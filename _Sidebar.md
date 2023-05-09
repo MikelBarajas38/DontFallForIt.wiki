@@ -1,6 +1,6 @@
 ### **Wiki**
 
-* [Home :bookmark:](https://github.com/MikelBarajas38/OOP-proyecto-Greenfoot/wiki/Don't-Fall-For-It!)
+* [Home :bookmark:](https://github.com/MikelBarajas38/OOP-proyecto-Greenfoot/wiki)
 
 **About**
 
