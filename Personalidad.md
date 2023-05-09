@@ -1,3 +1,5 @@
+# Personalidad del Juego
+
 ## Look and Feel<br>
 Es un mundo estilo retro donde cada personaje tiene una personalidad única, con diseños cómicos. La silueta de los niveles es geométrica, pero los elementos le dan un toque caótico y su jugabilidad le da un ritmo frenético, impulsando a la toma de decisiones rápidas y a navegar los niveles como si fuera una carrera. La historia no es tan serie, y es más una excusa para que inicie la acción principal del juego.
 
