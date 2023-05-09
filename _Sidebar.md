@@ -1,4 +1,4 @@
-**Wiki**
+### **Wiki**
 
 * [Home:bookmark:](https://github.com/MikelBarajas38/OOP-proyecto-Greenfoot/wiki)
 
