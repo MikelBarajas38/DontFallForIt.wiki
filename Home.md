@@ -4,5 +4,6 @@ Don´t Fall For It! es un juego puzzler de plataformas 2D donde la gravedad camb
 ## Tecnología
 Juego Implementado usando greenfoot.
 
+## Créditos
 Mikel Ignacio Barajas Martínez – Luis Ángel Sánchez Múñiz
 Proyecto de Tecnología Orientada a Objetos, UASLP.
