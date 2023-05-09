@@ -1,6 +1,6 @@
 **Wiki**
 
-[Home](https://github.com/MikelBarajas38/OOP-proyecto-Greenfoot/wiki)
+* [Home](https://github.com/MikelBarajas38/OOP-proyecto-Greenfoot/wiki)
 
 **About**
 
